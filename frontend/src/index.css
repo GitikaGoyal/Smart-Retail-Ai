@@ -1,0 +1,59 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Global background */
+body {
+  @apply text-gray-800;
+  --g1: #eef2ff;
+  --g2: #f8fafc;
+  background: linear-gradient(120deg, var(--g1), var(--g2));
+  background-size: 200% 200%;
+  animation: gradient-pan 12s ease infinite;
+  position: relative;
+  min-height: 100vh;
+}
+
+html.dark body {
+  @apply text-gray-100;
+  --g1: #0b1220;
+  --g2: #0f172a;
+}
+
+/* Animated blob and subtle noise overlay */
+body::before {
+  content: "";
+  position: fixed;
+  inset: -20% -10% auto auto;
+  width: 40vw;
+  height: 40vw;
+  background: radial-gradient(circle at 30% 30%, rgba(99,102,241,0.25), transparent 60%),
+              radial-gradient(circle at 70% 70%, rgba(16,185,129,0.18), transparent 60%);
+  filter: blur(60px);
+  transform: translateZ(0);
+  animation: blob-float 18s ease-in-out infinite;
+  pointer-events: none;
+}
+
+body::after {
+  content: "";
+  position: fixed;
+  inset: 0;
+  background-image: radial-gradient(rgba(0,0,0,0.03) 1px, transparent 1px);
+  background-size: 3px 3px;
+  mix-blend-mode: multiply;
+  opacity: 0.4;
+  pointer-events: none;
+}
+
+@keyframes gradient-pan {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+@keyframes blob-float {
+  0% { transform: translate(0,0) scale(1); }
+  50% { transform: translate(-5%, 3%) scale(1.05); }
+  100% { transform: translate(0,0) scale(1); }
+}

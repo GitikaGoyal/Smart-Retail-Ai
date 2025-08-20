@@ -1,0 +1,17 @@
+# Optional heavy dependencies (install only if you need these features)
+
+# Recommender alternatives
+implicit==0.7.2       # ALS-based collaborative filtering (requires compiled deps)
+lightfm==1.17         # Hybrid recommender (may fail on Windows without build tools)
+
+# Forecasting
+prophet==1.1.5        # Facebook Prophet (requires C++ toolchain)
+
+# Image Tagging
+torch==2.3.1
+torchvision==0.18.1
+efficientnet-pytorch==0.7.1
+
+# MLflow for model tracking
+mlflow==2.15.1
+
