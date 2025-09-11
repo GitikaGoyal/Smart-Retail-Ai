@@ -186,42 +186,6 @@ curl -X POST "http://127.0.0.1:8000/forecast/" \
 - **Code Comments**: Comprehensive inline documentation
 - **README**: Complete setup and usage instructions
 
-## 🐙 **GitHub Setup**
-
-### **Before Pushing to GitHub**
-
-1. **Clean the project** (remove generated files):
-
-```bash
-# Remove virtual environments and dependencies
-rm -rf backend/venv/
-rm -rf frontend/node_modules/
-rm -rf backend/__pycache__/
-rm -rf backend/app/__pycache__/
-
-# Remove MLflow data (will be regenerated)
-rm -rf mlruns/
-rm -f mlflow_summary.json
-```
-
-2. **Set up environment variables**:
-
-```bash
-# Copy template files
-cp backend/env.example backend/.env
-# Edit .env with your actual values
-```
-
-3. **Initialize Git repository**:
-
-```bash
-git init
-git add .
-git commit -m "Initial commit: Smart Retail AI Platform"
-git branch -M main
-git remote add origin https://github.com/YOUR_USERNAME/smart-retail-ai.git
-git push -u origin main
-```
 
 ### **Repository Structure**
 
@@ -248,7 +212,3 @@ smart-retail-ai/
 - **Actions**: For CI/CD (optional)
 - **Wiki**: For detailed documentation
 - **Releases**: For version tagging
-
----
-
-**Status**: ✅ **COMPLETE** - All resume bullet points fully implemented and production-ready!
