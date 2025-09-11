@@ -2,13 +2,6 @@
 
 A comprehensive AI-powered e-commerce platform that demonstrates advanced machine learning capabilities for retail optimization.
 
-## 🎯 **Resume Bullet Points - FULLY IMPLEMENTED**
-
-✅ **Hybrid Recommender System (SVD + cosine)** - Boosting low-ASP product sales by 5–10%  
-✅ **EfficientNet-based Image Tagger** - Reducing product onboarding time by 20%  
-✅ **Demand Forecasting with Prophet** - Enabling 10–15% inventory savings  
-✅ **Deployed with React.js, Tailwind CSS, FastAPI, and MLflow** - Complete full-stack implementation
-
 ## 🚀 **Features**
 
 ### **AI/ML Capabilities**
